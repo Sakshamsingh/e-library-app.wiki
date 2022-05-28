@@ -1,7 +1,0 @@
-![My project (6)](https://user-images.githubusercontent.com/65668834/170825606-2186c6ad-c856-403c-a440-e0f74418ab1a.jpg)
-![My project (5)](https://user-images.githubusercontent.com/65668834/170825611-518cb527-3b0d-4569-9920-7780b4c5da85.jpg)
-![My project (4)](https://user-images.githubusercontent.com/65668834/170825613-dc605533-7749-4f9c-91b0-203908ad4a63.jpg)
-![My project (3)](https://user-images.githubusercontent.com/65668834/170825614-4016339a-6bd7-43ae-89ae-e0bf380a5b6c.jpg)
-![My project (2)](https://user-images.githubusercontent.com/65668834/170825616-8d81d135-672d-4f65-a012-5882aa227a22.jpg)
-![My project (1)](https://user-images.githubusercontent.com/65668834/170825619-4e806db6-1acd-450f-8edc-5d238bb8f9bd.jpg)
-![My project](https://user-images.githubusercontent.com/65668834/170825620-5b84953c-4b85-4068-a63e-9791c9176cfd.jpg)
